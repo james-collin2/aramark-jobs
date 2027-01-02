@@ -1,0 +1,4 @@
+2027-01-02 03:58:05,228 - INFO - Starting API job scraper
+2027-01-02 03:58:05,228 - INFO - Loaded 853 master facilities
+2027-01-02 03:58:05,228 - INFO - Fetching jobs from API...
+2027-01-02 03:58:05,415 - ERROR - API request failed with status 403
